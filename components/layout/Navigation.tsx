@@ -39,7 +39,7 @@ export function Navigation() {
           "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
           scrolled
             ? "bg-cream/95 backdrop-blur-md shadow-sm"
-            : "bg-transparent"
+            : "bg-gradient-to-b from-black/40 to-transparent"
         )}
       >
         <div className="container mx-auto px-6 flex items-center justify-between h-18 py-4">
@@ -64,7 +64,7 @@ export function Navigation() {
                 href={link.href}
                 className={cn(
                   "font-sans text-sm tracking-wide transition-colors hover:text-gold",
-                  scrolled ? "text-muted" : "text-cream/80"
+                  scrolled ? "text-muted" : "text-cream"
                 )}
               >
                 {link.label}

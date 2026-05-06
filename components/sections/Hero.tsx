@@ -15,7 +15,7 @@ export function Hero() {
         className="object-cover"
         sizes="100vw"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-slate/80 via-slate/50 to-slate/20" />
+      <div className="absolute inset-0 bg-gradient-to-r from-slate/85 via-slate/60 to-slate/40" />
 
       <div className="relative z-10 container mx-auto px-6 flex flex-col items-start max-w-4xl">
         <motion.p
@@ -44,7 +44,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.55 }}
-          className="font-sans text-cream/80 text-lg md:text-xl max-w-xl mb-10 leading-relaxed"
+          className="font-sans text-cream text-lg md:text-xl max-w-xl mb-10 leading-relaxed"
         >
           Annett Junghans – Malermeisterin aus Leipzig. Individuelle
           Farbkonzepte, Premium-Tapeten und handwerkliche Perfektion seit über
@@ -65,7 +65,7 @@ export function Hero() {
           </a>
           <a
             href="#referenzen"
-            className="border border-cream/50 text-cream font-sans font-medium px-8 py-4 rounded-md hover:bg-cream/10 transition-all text-center"
+            className="border-2 border-cream text-cream font-sans font-medium px-8 py-4 rounded-md hover:bg-cream/15 transition-all text-center"
           >
             Referenzen ansehen
           </a>
